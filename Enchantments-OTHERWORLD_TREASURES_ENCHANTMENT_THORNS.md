@@ -2,7 +2,7 @@
 
 [首页](Home) / [附魔图鉴](Enchantments)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_ENCHANTMENT_THORNS.webp" width="96" alt="荆棘">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_ENCHANTMENT_THORNS.webp" width="96" alt="荆棘">
 
 ## 效果
 

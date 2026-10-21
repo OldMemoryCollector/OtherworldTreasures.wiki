@@ -2,7 +2,7 @@
 
 [首页](Home) / [遗物图鉴](Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_MYTHIC_CHARM.webp" width="96" alt="神话护身符">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_MYTHIC_CHARM.webp" width="96" alt="神话护身符">
 
 **稀有度：**先古
 

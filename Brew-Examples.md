@@ -6,7 +6,7 @@
 
 ## 1. 弱无药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_01.webp" width="96" alt="弱无药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_01.webp" width="96" alt="弱无药水">
 
 **口味：**酸味　**感觉：**疲惫的　**浓度：**适中
 
@@ -15,7 +15,7 @@
 
 ## 2. 耗连黑药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_02.webp" width="96" alt="耗连黑药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_02.webp" width="96" alt="耗连黑药水">
 
 **口味：**怪味　**感觉：**残酷的　**浓度：**浓味
 
@@ -25,7 +25,7 @@
 
 ## 3. 刀混暗药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_03.webp" width="96" alt="刀混暗药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_03.webp" width="96" alt="刀混暗药水">
 
 **口味：**清凉　**感觉：**残酷的　**浓度：**浓味
 
@@ -35,7 +35,7 @@
 
 ## 4. 备仪弱药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_04.webp" width="96" alt="备仪弱药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_04.webp" width="96" alt="备仪弱药水">
 
 **口味：**麻味　**感觉：**愤怒的　**浓度：**特浓
 
@@ -45,7 +45,7 @@
 
 ## 5. 疗位药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_05.webp" width="96" alt="疗位药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_05.webp" width="96" alt="疗位药水">
 
 **口味：**甜味　**感觉：**浪漫的　**浓度：**稀薄
 
@@ -54,7 +54,7 @@
 
 ## 6. 力涌回药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_06.webp" width="96" alt="力涌回药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_06.webp" width="96" alt="力涌回药水">
 
 **口味：**辣味　**感觉：**怀旧的　**浓度：**浓味
 
@@ -64,7 +64,7 @@
 
 ## 7. 格回钝药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_07.webp" width="96" alt="格回钝药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_07.webp" width="96" alt="格回钝药水">
 
 **口味：**甜味　**感觉：**温柔的　**浓度：**特浓
 
@@ -74,7 +74,7 @@
 
 ## 8. 力知小药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_08.webp" width="96" alt="力知小药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_08.webp" width="96" alt="力知小药水">
 
 **口味：**鲜味　**感觉：**绝望的　**浓度：**稀薄
 
@@ -84,7 +84,7 @@
 
 ## 9. 捷升脆药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_09.webp" width="96" alt="捷升脆药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_09.webp" width="96" alt="捷升脆药水">
 
 **口味：**咸味　**感觉：**温柔的　**浓度：**特浓
 
@@ -94,7 +94,7 @@
 
 ## 10. 伤星星药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_10.webp" width="96" alt="伤星星药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_10.webp" width="96" alt="伤星星药水">
 
 **口味：**涩味　**感觉：**孤独的　**浓度：**淡味
 
@@ -104,7 +104,7 @@
 
 ## 11. 量力复药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_11.webp" width="96" alt="量力复药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_11.webp" width="96" alt="量力复药水">
 
 **口味：**辣味　**感觉：**充满希望的　**浓度：**超浓
 
@@ -114,7 +114,7 @@
 
 ## 12. 毒辉血药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_12.webp" width="96" alt="毒辉血药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_12.webp" width="96" alt="毒辉血药水">
 
 **口味：**酸味　**感觉：**绝望的　**浓度：**稀薄
 
@@ -124,7 +124,7 @@
 
 ## 13. 蓄量挡药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_13.webp" width="96" alt="蓄量挡药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_13.webp" width="96" alt="蓄量挡药水">
 
 **口味：**咸味　**感觉：**浪漫的　**浓度：**稀薄
 
@@ -134,7 +134,7 @@
 
 ## 14. 污弱攻药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_14.webp" width="96" alt="污弱攻药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_14.webp" width="96" alt="污弱攻药水">
 
 **口味：**麻味　**感觉：**绝望的　**浓度：**稀薄
 
@@ -144,7 +144,7 @@
 
 ## 15. 时疗药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_15.webp" width="96" alt="时疗药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_15.webp" width="96" alt="时疗药水">
 
 **口味：**鲜味　**感觉：**疲惫的　**浓度：**适中
 
@@ -153,7 +153,7 @@
 
 ## 16. 复虚药水
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BREW_SAMPLE_16.webp" width="96" alt="复虚药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BREW_SAMPLE_16.webp" width="96" alt="复虚药水">
 
 **口味：**苦味　**感觉：**孤独的　**浓度：**淡味
 

@@ -2,7 +2,7 @@
 
 [首页](Home) / [能力图鉴](Powers)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_POWER_HEATBLAST_SOLAR_FLARE_POWER.webp" width="96" alt="太阳耀斑">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_POWER_HEATBLAST_SOLAR_FLARE_POWER.webp" width="96" alt="太阳耀斑">
 
 ## 效果
 

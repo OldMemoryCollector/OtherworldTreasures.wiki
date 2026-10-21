@@ -2,7 +2,7 @@
 
 [首页](Home) / [银色遗物](Silver-Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/NATIVE_RELIC_POLLINOUS_CORE.webp" width="96" alt="银·花粉核心">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/NATIVE_RELIC_POLLINOUS_CORE.webp" width="96" alt="银·花粉核心">
 
 **稀有度：**事件
 

@@ -2,7 +2,7 @@
 
 [首页](Home) / [附魔图鉴](Enchantments)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_ENCHANTMENT_KNOCKBACK_II.webp" width="96" alt="击退Ⅱ">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_ENCHANTMENT_KNOCKBACK_II.webp" width="96" alt="击退Ⅱ">
 
 ## 效果
 

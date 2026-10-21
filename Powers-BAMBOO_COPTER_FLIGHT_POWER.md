@@ -2,7 +2,7 @@
 
 [首页](Home) / [能力图鉴](Powers)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/BAMBOO_COPTER_FLIGHT_POWER.webp" width="96" alt="起飞">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/BAMBOO_COPTER_FLIGHT_POWER.webp" width="96" alt="起飞">
 
 ## 效果
 

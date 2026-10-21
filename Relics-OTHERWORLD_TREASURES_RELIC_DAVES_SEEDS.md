@@ -2,7 +2,7 @@
 
 [首页](Home) / [遗物图鉴](Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_DAVES_SEEDS.webp" width="96" alt="戴夫的种子">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_DAVES_SEEDS.webp" width="96" alt="戴夫的种子">
 
 **稀有度：**先古
 

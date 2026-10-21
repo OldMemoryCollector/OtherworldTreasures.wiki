@@ -2,7 +2,7 @@
 
 [首页](Home) / [遗物图鉴](Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_WHAT_IF_PHONE_BOOTH.webp" width="96" alt="如果电话亭">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_WHAT_IF_PHONE_BOOTH.webp" width="96" alt="如果电话亭">
 
 **稀有度：**99
 

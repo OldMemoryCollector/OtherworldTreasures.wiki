@@ -2,7 +2,7 @@
 
 [首页](Home) / [遗物图鉴](Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_SHRINK_RAY.webp" width="96" alt="缩小灯">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_RELIC_SHRINK_RAY.webp" width="96" alt="缩小灯">
 
 **稀有度：**99
 

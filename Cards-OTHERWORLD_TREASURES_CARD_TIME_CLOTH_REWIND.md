@@ -2,7 +2,7 @@
 
 [首页](Home) / [卡牌图鉴](Cards)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_CARD_TIME_CLOTH_REWIND.webp" width="280" alt="回溯">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_CARD_TIME_CLOTH_REWIND.webp" width="280" alt="回溯">
 
 **稀有度：**状态　**类型：**状态　**基础费用：**X　**目标：**无
 

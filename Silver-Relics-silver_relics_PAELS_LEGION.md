@@ -2,7 +2,7 @@
 
 [首页](Home) / [银色遗物](Silver-Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/NATIVE_RELIC_PAELS_LEGION.webp" width="96" alt="银·佩尔的士兵">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/NATIVE_RELIC_PAELS_LEGION.webp" width="96" alt="银·佩尔的士兵">
 
 **稀有度：**先古
 

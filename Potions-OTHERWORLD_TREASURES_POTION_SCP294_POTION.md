@@ -2,7 +2,7 @@
 
 [首页](Home) / [药水图鉴](Potions)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_POTION_SCP294_POTION.webp" width="96" alt="异常药水">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_POTION_SCP294_POTION.webp" width="96" alt="异常药水">
 
 **稀有度：**稀有　**目标：**自身
 

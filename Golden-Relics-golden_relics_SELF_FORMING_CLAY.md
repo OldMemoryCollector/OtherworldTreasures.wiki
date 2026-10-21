@@ -2,7 +2,7 @@
 
 [首页](Home) / [金色遗物](Golden-Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/NATIVE_RELIC_SELF_FORMING_CLAY.webp" width="96" alt="金·自成型黏土">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/NATIVE_RELIC_SELF_FORMING_CLAY.webp" width="96" alt="金·自成型黏土">
 
 **稀有度：**罕见
 

@@ -2,7 +2,7 @@
 
 [首页](Home) / [卡牌图鉴](Cards)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/OTHERWORLD_TREASURES_CARD_SUNFLOWER_CARD.webp" width="280" alt="向日葵">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/OTHERWORLD_TREASURES_CARD_SUNFLOWER_CARD.webp" width="280" alt="向日葵">
 
 **稀有度：**衍生　**类型：**技能　**基础费用：**2　**目标：**自身
 

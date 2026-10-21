@@ -2,7 +2,7 @@
 
 [首页](Home) / [金色遗物](Golden-Relics)
 
-<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/main/docs/wiki/images/NATIVE_RELIC_BURNING_BLOOD.webp" width="96" alt="金·燃烧之血">
+<img src="https://raw.githubusercontent.com/OldMemoryCollector/OtherworldTreasures/649607997a97ca669f021f26fe4fde4ef53231fb/docs/wiki/images/NATIVE_RELIC_BURNING_BLOOD.webp" width="96" alt="金·燃烧之血">
 
 **稀有度：**初始
 
